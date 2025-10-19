@@ -1,0 +1,5 @@
+{
+  "type": "memcache",
+  "url": "localhost:11211",
+  "autoTTL": true
+}
